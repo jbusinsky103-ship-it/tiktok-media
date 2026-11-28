@@ -58,3 +58,8 @@
 - 2026-11-28: Signs someone is playing mind games with you (cards, 14:00)
 - 2026-11-28: How to make someone regret losing you (video, 16:00)
 - 2026-11-28: Phrases manipulators use on you (cards, 18:00)
+- 2026-11-29: Signs someone is secretly competing with you (cards, 10:00)
+- 2026-11-29: How to make anyone do you a favor (video, 12:00)
+- 2026-11-29: Signs someone feels guilty about what they did (cards, 14:00)
+- 2026-11-29: How to shut down a manipulator (video, 16:00)
+- 2026-11-29: Signs you're the strongest person in the room (cards, 18:00)
