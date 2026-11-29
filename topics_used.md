@@ -63,3 +63,8 @@
 - 2026-11-29: Signs someone feels guilty about what they did (cards, 14:00)
 - 2026-11-29: How to shut down a manipulator (video, 16:00)
 - 2026-11-29: Signs you're the strongest person in the room (cards, 18:00)
+- 2026-11-30: Signs someone is emotionally unavailable (cards, 10:00)
+- 2026-11-30: How to get anyone's attention without a word (video, 12:00)
+- 2026-11-30: Signs you're just their option (cards, 14:00)
+- 2026-11-30: How to spot someone's hidden agenda (video, 16:00)
+- 2026-11-30: Signs you're a target for manipulators (cards, 18:00)
