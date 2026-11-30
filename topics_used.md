@@ -68,3 +68,8 @@
 - 2026-11-30: Signs you're just their option (cards, 14:00)
 - 2026-11-30: How to spot someone's hidden agenda (video, 16:00)
 - 2026-11-30: Signs you're a target for manipulators (cards, 18:00)
+- 2026-12-01: Signs someone secretly respects you (cards, 10:00)
+- 2026-12-01: How to make anyone think about you (video, 12:00)
+- 2026-12-01: Signs someone is trying to make you insecure (cards, 14:00)
+- 2026-12-01: How to never look desperate (video, 16:00)
+- 2026-12-01: Body language signs someone feels superior to you (cards, 18:00)
