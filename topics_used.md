@@ -73,3 +73,8 @@
 - 2026-12-01: Signs someone is trying to make you insecure (cards, 14:00)
 - 2026-12-01: How to never look desperate (video, 16:00)
 - 2026-12-01: Body language signs someone feels superior to you (cards, 18:00)
+- 2026-12-02: Signs someone is pretending to like you (cards, 10:00)
+- 2026-12-02: How to make anyone listen to you (video, 12:00)
+- 2026-12-02: Signs someone uses silence to control you (cards, 14:00)
+- 2026-12-02: How to set boundaries without losing people (video, 16:00)
+- 2026-12-02: Body language signs someone is nervous around you (cards, 18:00)
