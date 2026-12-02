@@ -1,0 +1,95 @@
+{
+"scenes": [
+{
+"tag": "dark psychology",
+"lines": [
+[
+"How to make\nanyone feel\ncomfortable\naround you",
+"serif_italic",
+96,
+"white"
+],
+[
+"#2 is underrated",
+"sans",
+42,
+"gray"
+]
+],
+"dur": 3.2
+},
+{
+"tag": "rule one",
+"lines": [
+[
+"Mirror their\nenergy.",
+"serif_italic",
+92,
+"white"
+],
+[
+"Match their pace and tone.\nPeople trust what feels familiar.",
+"sans",
+42,
+"gray"
+]
+],
+"dur": 3.4
+},
+{
+"tag": "rule two",
+"lines": [
+[
+"Remember the\nsmall details.",
+"serif_italic",
+88,
+"white"
+],
+[
+"A name. A pet. A plan they mentioned.\nIt tells them they matter.",
+"sans",
+42,
+"gray"
+]
+],
+"dur": 3.4
+},
+{
+"tag": "rule three",
+"lines": [
+[
+"Give them\nspace to talk.",
+"serif_italic",
+88,
+"white"
+],
+[
+"Ask, then stay quiet.\nGood listeners are remembered.",
+"sans",
+42,
+"gray"
+]
+],
+"dur": 3.4
+},
+{
+"tag": "rule four",
+"lines": [
+[
+"Never make them\nfeel judged.",
+"serif_italic",
+88,
+"red"
+],
+[
+"Calm reactions build trust.\nShocked reactions end it.",
+"sans",
+42,
+"gray"
+]
+],
+"dur": 3.4
+}
+],
+"cover": true
+}

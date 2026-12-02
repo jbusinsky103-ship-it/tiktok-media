@@ -1,0 +1,95 @@
+{
+"scenes": [
+{
+"tag": "dark psychology",
+"lines": [
+[
+"How to deal\nwith someone who\nalways plays\nthe victim",
+"serif_italic",
+92,
+"white"
+],
+[
+"#3 changes everything",
+"sans",
+42,
+"gray"
+]
+],
+"dur": 3.2
+},
+{
+"tag": "rule one",
+"lines": [
+[
+"Don't defend\nyourself.",
+"serif_italic",
+92,
+"white"
+],
+[
+"Every explanation gives them\nmore to twist.",
+"sans",
+42,
+"gray"
+]
+],
+"dur": 3.4
+},
+{
+"tag": "rule two",
+"lines": [
+[
+"Stick to\nthe facts.",
+"serif_italic",
+92,
+"white"
+],
+[
+"Feelings can be argued.\nFacts can't.",
+"sans",
+42,
+"gray"
+]
+],
+"dur": 3.4
+},
+{
+"tag": "rule three",
+"lines": [
+[
+"Stop rescuing\nthem.",
+"serif_italic",
+92,
+"red"
+],
+[
+"The victim role only works\nif someone plays the hero.",
+"sans",
+42,
+"gray"
+]
+],
+"dur": 3.4
+},
+{
+"tag": "rule four",
+"lines": [
+[
+"Ask: \"What will\nyou do about it?\"",
+"serif_italic",
+84,
+"white"
+],
+[
+"Responsibility ends\nthe performance.",
+"sans",
+42,
+"gray"
+]
+],
+"dur": 3.4
+}
+],
+"cover": true
+}
