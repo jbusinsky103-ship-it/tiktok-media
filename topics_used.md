@@ -78,3 +78,8 @@
 - 2026-12-02: Signs someone uses silence to control you (cards, 14:00)
 - 2026-12-02: How to set boundaries without losing people (video, 16:00)
 - 2026-12-02: Body language signs someone is nervous around you (cards, 18:00)
+- 2026-12-03: Signs you're being triangulated (cards, 10:00)
+- 2026-12-03: How to deal with someone who always plays the victim (video, 12:00)
+- 2026-12-03: Signs of a fake apology (cards, 14:00)
+- 2026-12-03: How to make anyone feel comfortable around you (video, 16:00)
+- 2026-12-03: Hand gestures that reveal what people really think (cards, 18:00)
