@@ -83,3 +83,8 @@
 - 2026-12-03: Signs of a fake apology (cards, 14:00)
 - 2026-12-03: How to make anyone feel comfortable around you (video, 16:00)
 - 2026-12-03: Hand gestures that reveal what people really think (cards, 18:00)
+- 2026-12-05: Signs someone is breadcrumbing you (cards, 10:00)
+- 2026-12-05: How to make people afraid to disrespect you (video, 12:00)
+- 2026-12-05: Signs someone is projecting onto you (cards, 14:00)
+- 2026-12-05: Signs they're manipulating you over text (video, 16:00)
+- 2026-12-05: Body language signs someone is mirroring you (cards, 18:00)
