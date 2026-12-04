@@ -1,0 +1,95 @@
+{
+ "scenes": [
+  {
+   "tag": "dark psychology",
+   "lines": [
+    [
+     "Signs they're\nmanipulating you\nover text",
+     "serif_italic",
+     92,
+     "white"
+    ],
+    [
+     "#3 is the sneakiest",
+     "sans",
+     42,
+     "gray"
+    ]
+   ],
+   "dur": 3.2
+  },
+  {
+   "tag": "sign one",
+   "lines": [
+    [
+     "Hot and cold\nreplies.",
+     "serif_italic",
+     92,
+     "white"
+    ],
+    [
+     "Instant one day, gone the next.\nUncertainty keeps you hooked.",
+     "sans",
+     42,
+     "gray"
+    ]
+   ],
+   "dur": 3.4
+  },
+  {
+   "tag": "sign two",
+   "lines": [
+    [
+     "\"Read\" \u2014\nno reply.",
+     "serif_italic",
+     92,
+     "white"
+    ],
+    [
+     "Silence is used as punishment\nto make you chase.",
+     "sans",
+     42,
+     "gray"
+    ]
+   ],
+   "dur": 3.4
+  },
+  {
+   "tag": "sign three",
+   "lines": [
+    [
+     "\"Never mind.\"",
+     "serif_italic",
+     92,
+     "red"
+    ],
+    [
+     "They start something, then pull back,\nso you beg for the rest.",
+     "sans",
+     42,
+     "gray"
+    ]
+   ],
+   "dur": 3.4
+  },
+  {
+   "tag": "sign four",
+   "lines": [
+    [
+     "They rewrite\nwhat they said.",
+     "serif_italic",
+     92,
+     "white"
+    ],
+    [
+     "\"I never said that.\"\nScreenshots don't lie.",
+     "sans",
+     42,
+     "gray"
+    ]
+   ],
+   "dur": 3.4
+  }
+ ],
+ "cover": true
+}

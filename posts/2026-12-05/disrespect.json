@@ -1,0 +1,95 @@
+{
+ "scenes": [
+  {
+   "tag": "dark psychology",
+   "lines": [
+    [
+     "How to make\npeople afraid\nto disrespect you",
+     "serif_italic",
+     92,
+     "white"
+    ],
+    [
+     "#4 changes everything",
+     "sans",
+     42,
+     "gray"
+    ]
+   ],
+   "dur": 3.2
+  },
+  {
+   "tag": "rule one",
+   "lines": [
+    [
+     "Don't laugh\nit off.",
+     "serif_italic",
+     92,
+     "white"
+    ],
+    [
+     "A joke at your expense\nis a test. Don't pass it.",
+     "sans",
+     42,
+     "gray"
+    ]
+   ],
+   "dur": 3.4
+  },
+  {
+   "tag": "rule two",
+   "lines": [
+    [
+     "Go silent.\nHold eye contact.",
+     "serif_italic",
+     92,
+     "white"
+    ],
+    [
+     "Three seconds of calm silence\nsays more than any comeback.",
+     "sans",
+     42,
+     "gray"
+    ]
+   ],
+   "dur": 3.4
+  },
+  {
+   "tag": "rule three",
+   "lines": [
+    [
+     "Ask them\nto repeat it.",
+     "serif_italic",
+     92,
+     "white"
+    ],
+    [
+     "\"Sorry, what did you mean?\"\nMost people back down instantly.",
+     "sans",
+     42,
+     "gray"
+    ]
+   ],
+   "dur": 3.4
+  },
+  {
+   "tag": "rule four",
+   "lines": [
+    [
+     "Be willing\nto walk away.",
+     "serif_italic",
+     92,
+     "red"
+    ],
+    [
+     "People only respect\nwhat they can lose.",
+     "sans",
+     42,
+     "gray"
+    ]
+   ],
+   "dur": 3.4
+  }
+ ],
+ "cover": true
+}
