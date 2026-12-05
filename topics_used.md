@@ -88,3 +88,8 @@
 - 2026-12-05: Signs someone is projecting onto you (cards, 14:00)
 - 2026-12-05: Signs they're manipulating you over text (video, 16:00)
 - 2026-12-05: Body language signs someone is mirroring you (cards, 18:00)
+- 2026-12-06: Signs someone is trying to isolate you (cards, 10:00)
+- 2026-12-06: How to become more attractive without changing your looks (video, 12:00)
+- 2026-12-06: Signs a toxic ex is hoovering you back (cards, 14:00)
+- 2026-12-06: How to take back control of any conversation (video, 16:00)
+- 2026-12-06: Your feet reveal what you really think (cards, 18:00)
