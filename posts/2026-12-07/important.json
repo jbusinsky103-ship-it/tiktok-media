@@ -1,0 +1,95 @@
+{
+ "scenes": [
+  {
+   "tag": "dark psychology",
+   "lines": [
+    [
+     "How to make\nanyone feel\nimportant",
+     "serif_italic",
+     88,
+     "white"
+    ],
+    [
+     "#4 makes them never forget you",
+     "sans",
+     42,
+     "gray"
+    ]
+   ],
+   "dur": 3.4
+  },
+  {
+   "tag": "step one",
+   "lines": [
+    [
+     "Use their name.",
+     "serif_italic",
+     92,
+     "white"
+    ],
+    [
+     "It's the sweetest sound\nto any human ear.",
+     "sans",
+     42,
+     "gray"
+    ]
+   ],
+   "dur": 3.4
+  },
+  {
+   "tag": "step two",
+   "lines": [
+    [
+     "Remember the\nsmall details.",
+     "serif_italic",
+     92,
+     "white"
+    ],
+    [
+     "Their dog's name. Their exam.\nIt shows they matter.",
+     "sans",
+     42,
+     "gray"
+    ]
+   ],
+   "dur": 3.4
+  },
+  {
+   "tag": "step three",
+   "lines": [
+    [
+     "Ask a second\nquestion.",
+     "serif_italic",
+     92,
+     "white"
+    ],
+    [
+     "Follow-up questions prove\nyou actually listened.",
+     "sans",
+     42,
+     "gray"
+    ]
+   ],
+   "dur": 3.4
+  },
+  {
+   "tag": "step four",
+   "lines": [
+    [
+     "Make them feel\nseen, not judged.",
+     "serif_italic",
+     92,
+     "red"
+    ],
+    [
+     "People forget what you said.\nNever how you made them feel.",
+     "sans",
+     42,
+     "gray"
+    ]
+   ],
+   "dur": 3.4
+  }
+ ],
+ "cover": true
+}

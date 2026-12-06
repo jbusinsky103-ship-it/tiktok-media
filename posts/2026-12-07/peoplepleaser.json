@@ -1,0 +1,95 @@
+{
+ "scenes": [
+  {
+   "tag": "dark psychology",
+   "lines": [
+    [
+     "How to stop\nbeing a\npeople pleaser",
+     "serif_italic",
+     88,
+     "white"
+    ],
+    [
+     "#3 feels impossible at first",
+     "sans",
+     42,
+     "gray"
+    ]
+   ],
+   "dur": 3.4
+  },
+  {
+   "tag": "step one",
+   "lines": [
+    [
+     "Pause before\nyou say yes.",
+     "serif_italic",
+     92,
+     "white"
+    ],
+    [
+     "\"Let me check and get back to you.\"\nTime kills the guilt reflex.",
+     "sans",
+     42,
+     "gray"
+    ]
+   ],
+   "dur": 3.4
+  },
+  {
+   "tag": "step two",
+   "lines": [
+    [
+     "Stop over-\napologizing.",
+     "serif_italic",
+     92,
+     "white"
+    ],
+    [
+     "Save \"sorry\" for real mistakes.\nNot for existing.",
+     "sans",
+     42,
+     "gray"
+    ]
+   ],
+   "dur": 3.4
+  },
+  {
+   "tag": "step three",
+   "lines": [
+    [
+     "Let them\nbe disappointed.",
+     "serif_italic",
+     92,
+     "white"
+    ],
+    [
+     "Their feelings are not\nyour responsibility.",
+     "sans",
+     42,
+     "gray"
+    ]
+   ],
+   "dur": 3.4
+  },
+  {
+   "tag": "step four",
+   "lines": [
+    [
+     "Say no\nwithout a reason.",
+     "serif_italic",
+     92,
+     "red"
+    ],
+    [
+     "\"No\" is a full sentence.\nExcuses invite negotiation.",
+     "sans",
+     42,
+     "gray"
+    ]
+   ],
+   "dur": 3.4
+  }
+ ],
+ "cover": true
+}
