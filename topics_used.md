@@ -93,3 +93,8 @@
 - 2026-12-06: Signs a toxic ex is hoovering you back (cards, 14:00)
 - 2026-12-06: How to take back control of any conversation (video, 16:00)
 - 2026-12-06: Your feet reveal what you really think (cards, 18:00)
+- 2026-12-07: Signs someone is using reverse psychology on you (cards, 10:00)
+- 2026-12-07: How to stop being a people pleaser (video, 12:00)
+- 2026-12-07: Signs of a passive-aggressive person (cards, 14:00)
+- 2026-12-07: How to make anyone feel important (video, 16:00)
+- 2026-12-07: Body language signs someone wants to leave the conversation (cards, 18:00)
