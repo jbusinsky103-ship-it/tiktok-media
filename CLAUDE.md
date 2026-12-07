@@ -26,20 +26,14 @@ Media host for scheduled TikTok posts. Files here are public; Metricool fetches 
   in topics_used.md. When all are used, write new ones into puzzles.json from the games (never one that reveals a
   game's final solution) — if no new clue images are available, tell the user instead of inventing a puzzle.
 
-## Daily run (2 posts per day — Metricool plan limit)
+## Daily run (2 posts per day — posted MANUALLY by the user; Metricool is over its plan limit)
 1. Read `topics_used.md`; pick 1 NEW card topic (never repeat) and the next unused puzzle from `puzzles.json`.
 2. Render: 1 card carousel (dark psychology) + 1 puzzle video (`--prev` = the last logged puzzle id). Look at every
    card and a few video frames before committing (check text fits, nothing cut off).
-3. Commit to `posts/YYYY-MM-DD/`, push to main, verify each raw URL returns 200.
-4. Schedule both in Metricool (blogId 7006725, network tiktok, timezone Europe/Warsaw) for the NEXT day:
-   cards at 12:00, puzzle video at 18:00. First call getScheduledPosts for that day: if a slot is already taken,
-   use 20:00 (then 08:00) instead so two posts never go out at the same time. tiktokData: title (required), privacyOption PUBLIC_TO_EVERYONE,
-   autoAddMusic true for cards (must be false for videos — Metricool rejects it), isAigc false. draft false.
-   autoPublish: true for BOTH cards and videos (with false, the video only triggers an app notification and
-   is never posted unless the user finishes it manually in TikTok). Videos carry the music bed from assets/music.
-   - Cards caption: 1 hook line + engagement question ("Which one hit hardest? Comment the number 👇") + "Free ebook in bio 🧠" + 4–6 hashtags incl. #darkpsychology #fyp.
-   - Puzzle caption: the puzzle's `caption` + "Comment your answer 👇 Answer tomorrow." + "Play the whole case: print-play.eu/en (link in bio) 🔍" + its `tags`. TikTok title: the puzzle's hook.
-5. Append both with date to `topics_used.md` (puzzle as `- YYYY-MM-DD: puzzle <id> (video, 18:00)`), commit and push.
-6. Send the user the day's puzzle MP4 (SendUserFile, display "attach") plus a Czech note with a ready-to-copy
-   Instagram caption. He posts it to Instagram Reels himself — never post to Instagram.
-7. If anything fails (push refused, Metricool error such as "account limit", network not connected), stop and report — don't retry endlessly.
+3. Commit to `posts/YYYY-MM-DD/`, push to main.
+4. Do NOT schedule anything in Metricool. Instead send everything to the user in this chat for manual posting next day:
+   - the 6 card JPEGs (SendUserFile, display "attach") + a ready-to-copy TikTok caption: 1 hook line + "Which one hit hardest? Comment the number 👇" + "Free ebook in bio 🧠" + 4–6 hashtags incl. #darkpsychology #fyp; suggested time 12:00 (tell him to add a trending sound in TikTok).
+   - the puzzle MP4 (SendUserFile, display "attach") + TikTok caption: the puzzle's `caption` + "Comment your answer 👇 Answer tomorrow." + "Play the whole case: print-play.eu/en (link in bio) 🔍" + its `tags`; suggested time 18:00. Also a ready-to-copy Instagram Reels caption for the same video.
+   Write the note in Czech, captions in English. Never post anywhere yourself.
+5. Append both with date to `topics_used.md` (puzzle as `- YYYY-MM-DD: puzzle <id> (video)`), commit and push.
+6. If anything fails (push refused, network not connected), stop and report — don't retry endlessly.

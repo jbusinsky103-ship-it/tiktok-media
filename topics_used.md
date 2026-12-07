@@ -98,6 +98,6 @@
 - 2026-12-07: Signs of a passive-aggressive person (cards, 14:00)
 - 2026-12-07: How to make anyone feel important (video, 16:00)
 - 2026-12-07: Body language signs someone wants to leave the conversation (cards, 18:00)
-- 2026-12-07: puzzle neon_hello (video, 18:00)
+- 2026-12-07: neon_hello puzzle NOT published (Metricool limit) – reuse it
 - 2026-12-08: Signs someone has a hidden dark side (cards, 12:00)
 - 2026-12-08: puzzle carol_candles (video, 18:00)
