@@ -101,3 +101,5 @@
 - 2026-12-07: neon_hello puzzle NOT published (Metricool limit) – reuse it
 - 2026-12-08: Signs someone has a hidden dark side (cards, 12:00)
 - 2026-12-08: puzzle carol_candles (video, 18:00)
+- 2026-12-09: Signs someone is talking behind your back (cards, 12:00)
+- 2026-12-09: puzzle neon_hello (video, 18:00)
