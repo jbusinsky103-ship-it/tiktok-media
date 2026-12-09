@@ -103,3 +103,5 @@
 - 2026-12-08: puzzle carol_candles (video, 18:00)
 - 2026-12-09: Signs someone is talking behind your back (cards, 12:00)
 - 2026-12-09: puzzle neon_hello (video, 18:00)
+- 2026-12-10: How to win every argument without raising your voice (cards, 12:00)
+- 2026-12-10: puzzle pip_giraffe (video, 18:00)
