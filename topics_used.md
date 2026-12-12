@@ -107,3 +107,5 @@
 - 2026-12-10: puzzle pip_giraffe (video, 18:00)
 - 2026-12-12: Phrases liars use without realizing (cards, 12:00)
 - 2026-12-12: puzzle neon_polaroids (video, 18:00)
+- 2026-12-13: Phrases that make anyone like you (cards, 12:00)
+- 2026-12-13: puzzle carol_mugs (video, 18:00)
