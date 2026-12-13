@@ -109,3 +109,5 @@
 - 2026-12-12: puzzle neon_polaroids (video, 18:00)
 - 2026-12-13: Phrases that make anyone like you (cards, 12:00)
 - 2026-12-13: puzzle carol_mugs (video, 18:00)
+- 2026-12-14: Signs someone is secretly attracted to you (cards, 12:00)
+- 2026-12-14: puzzle pip_patterns (video, 18:00)
