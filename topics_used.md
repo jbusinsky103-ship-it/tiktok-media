@@ -113,3 +113,5 @@
 - 2026-12-14: puzzle pip_patterns (video, 18:00)
 - 2026-12-15: Signs of a covert narcissist (cards, 12:00)
 - 2026-12-15: puzzle neon_pager (video, 18:00)
+- 2026-12-16: Signs you're in a toxic friendship (cards, 12:00)
+- 2026-12-16: puzzle carol_door (video, 18:00)
