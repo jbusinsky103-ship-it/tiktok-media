@@ -115,3 +115,5 @@
 - 2026-12-15: puzzle neon_pager (video, 18:00)
 - 2026-12-16: Signs you're in a toxic friendship (cards, 12:00)
 - 2026-12-16: puzzle carol_door (video, 18:00)
+- 2026-12-19: Signs the silent treatment is manipulation (cards, 12:00)
+- 2026-12-19: puzzle pip_shadows (video, 18:00)
