@@ -117,3 +117,5 @@
 - 2026-12-16: puzzle carol_door (video, 18:00)
 - 2026-12-19: Signs the silent treatment is manipulation (cards, 12:00)
 - 2026-12-19: puzzle pip_shadows (video, 18:00)
+- 2026-12-20: Signs someone is future faking you (cards, 12:00)
+- 2026-12-20: puzzle neon_tapes (video, 18:00)
