@@ -119,3 +119,5 @@
 - 2026-12-19: puzzle pip_shadows (video, 18:00)
 - 2026-12-20: Signs someone is future faking you (cards, 12:00)
 - 2026-12-20: puzzle neon_tapes (video, 18:00)
+- 2026-12-21: Signs someone is love bombing you (cards, 12:00)
+- 2026-12-21: puzzle carol_money (video, 18:00)
