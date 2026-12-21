@@ -121,3 +121,5 @@
 - 2026-12-20: puzzle neon_tapes (video, 18:00)
 - 2026-12-21: Signs someone is love bombing you (cards, 12:00)
 - 2026-12-21: puzzle carol_money (video, 18:00)
+- 2026-12-22: How to make anyone respect you (cards, 12:00)
+- 2026-12-22: puzzle pip_bananas (video, 18:00)
