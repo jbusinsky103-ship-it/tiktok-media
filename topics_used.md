@@ -125,3 +125,5 @@
 - 2026-12-22: puzzle pip_bananas (video, 18:00)
 - 2026-12-23: What a handshake reveals about anyone (cards, 12:00)
 - 2026-12-23: puzzle neon_sign (video, 18:00)
+- 2026-12-24: How to make anyone open up to you (cards, 12:00)
+- 2026-12-24: puzzle pip_secret (video, 18:00)
