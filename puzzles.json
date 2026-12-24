@@ -70,6 +70,11 @@
    "hook": "A secret picture tells you where the penguin is hiding.",
    "question": "Snowflakes = blue, hearts = yellow. What appears?",
    "answer": "A fridge-freezer! In the game, that's where the kids find the paper Pip hiding in your own home.",
-   "caption": "The best part: the penguin is really hiding at home.", "tags": "#kidsactivities #colorbynumber #printables #parenting #puzzle #fyp"}
+   "caption": "The best part: the penguin is really hiding at home.", "tags": "#kidsactivities #colorbynumber #printables #parenting #puzzle #fyp"},
+  {"id": "carol_clock", "game": "carol", "images": ["carol_clock.jpg"],
+   "hook": "Christmas Eve. The whole lodge went dark. Nobody touched this clock.",
+   "question": "So why does it say STOP 23:40? What does it tell the detective?",
+   "answer": "It's an ELECTRIC clock. It stopped the second the power died, so the lights went out at exactly 23:40.",
+   "caption": "Christmas Eve, a blackout and one clock that kept the secret.", "tags": "#christmas #mystery #puzzle #detective #whodunit #fyp"}
  ]
 }
