@@ -75,6 +75,11 @@
    "hook": "Christmas Eve. The whole lodge went dark. Nobody touched this clock.",
    "question": "So why does it say STOP 23:40? What does it tell the detective?",
    "answer": "It's an ELECTRIC clock. It stopped the second the power died, so the lights went out at exactly 23:40.",
-   "caption": "Christmas Eve, a blackout and one clock that kept the secret.", "tags": "#christmas #mystery #puzzle #detective #whodunit #fyp"}
+   "caption": "Christmas Eve, a blackout and one clock that kept the secret.", "tags": "#christmas #mystery #puzzle #detective #whodunit #fyp"},
+  {"id": "carol_shed", "game": "carol", "images": ["carol_shed.jpg"],
+   "hook": "The power died at 23:40. Everyone blamed the generator outside.",
+   "question": "Look at the snow by the generator shed. What does it tell you?",
+   "answer": "The snow in front of the shed door is untouched - no footprints at all. Nobody went out to the generator, so the power was cut from INSIDE the lodge.",
+   "caption": "Everyone blamed the generator. The snow disagrees.", "tags": "#christmas #mystery #puzzle #detective #whodunit #fyp"}
  ]
 }
