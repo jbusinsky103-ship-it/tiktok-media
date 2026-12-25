@@ -129,3 +129,5 @@
 - 2026-12-24: puzzle pip_secret (video, 18:00)
 - 2026-12-25: Signs a family member is quietly manipulating you (cards, 12:00)
 - 2026-12-25: puzzle carol_clock (video, 18:00)
+- 2026-12-26: Signs someone is keeping score on you (cards, 12:00)
+- 2026-12-26: puzzle carol_shed (video, 18:00)
