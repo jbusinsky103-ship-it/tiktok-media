@@ -131,3 +131,5 @@
 - 2026-12-25: puzzle carol_clock (video, 18:00)
 - 2026-12-26: Signs someone is keeping score on you (cards, 12:00)
 - 2026-12-26: puzzle carol_shed (video, 18:00)
+- 2026-12-27: Signs someone is only nice to you in public (cards, 12:00)
+- 2026-12-27: puzzle neon_receipt (video, 18:00)
