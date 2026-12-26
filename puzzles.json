@@ -80,6 +80,11 @@
    "hook": "The power died at 23:40. Everyone blamed the generator outside.",
    "question": "Look at the snow by the generator shed. What does it tell you?",
    "answer": "The snow in front of the shed door is untouched - no footprints at all. Nobody went out to the generator, so the power was cut from INSIDE the lodge.",
-   "caption": "Everyone blamed the generator. The snow disagrees.", "tags": "#christmas #mystery #puzzle #detective #whodunit #fyp"}
+   "caption": "Everyone blamed the generator. The snow disagrees.", "tags": "#christmas #mystery #puzzle #detective #whodunit #fyp"},
+  {"id": "neon_receipt", "game": "neon", "images": ["neon_receipt.jpg"],
+   "hook": "The Ruby of the West is gone. Then the detectives found this receipt.",
+   "question": "Read it carefully. Who bought this ruby replica?",
+   "answer": "Someone on the STAFF: 20% staff discount, staff card No. 027, paid in cash, so no name on it. Why would an insider need a fake ruby? That's the case.",
+   "caption": "One gift-shop receipt. One very expensive question.", "tags": "#mystery #puzzle #detective #whodunit #80s #fyp"}
  ]
 }
