@@ -134,3 +134,4 @@
 - 2026-12-27: Signs someone is only nice to you in public (cards, 12:00)
 - 2026-12-27: puzzle neon_receipt (video, 18:00)
 - 2026-12-28: How to make anyone feel like they've known you forever (cards, 12:00)
+- 2026-12-29: Signs someone is using your secrets against you (cards, 12:00)
