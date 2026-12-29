@@ -135,3 +135,4 @@
 - 2026-12-27: puzzle neon_receipt (video, 18:00)
 - 2026-12-28: How to make anyone feel like they've known you forever (cards, 12:00)
 - 2026-12-29: Signs someone is using your secrets against you (cards, 12:00)
+- 2026-12-30: Signs someone flatters you to use you (cards, 12:00)
