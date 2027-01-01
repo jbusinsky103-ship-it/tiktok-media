@@ -138,3 +138,4 @@
 - 2026-12-30: Signs someone flatters you to use you (cards, 12:00)
 - 2026-12-31: Signs your partner is micro-cheating (cards, 12:00)
 - 2027-01-01: Signs someone is testing you (cards, 12:00)
+- 2027-01-02: How to set boundaries manipulators can't break (cards, 12:00)
